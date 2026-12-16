@@ -1,11 +1,10 @@
 # 웹 기반 X-ray 뷰어 및 병변 어노테이션 툴
 
-순수 HTML5 / CSS3 / Vanilla JavaScript / Canvas 2D API로 만든 의료 영상 뷰어입니다. 외부 라이브러리와 서버 없이 동작하며, 판독 기록은 브라우저 `localStorage`에 저장됩니다.
+순수 HTML5 / CSS3 / Vanilla JavaScript / Canvas 2D API로 만든 의료 영상 뷰어입니다. 판독 기록은 브라우저 `localStorage`에 저장됩니다.
 
 ## 실행
 
 - 로컬: `index.html`을 브라우저에서 바로 열거나, 폴더에서 `python -m http.server 8000` 실행 후 http://localhost:8000 접속
-- 배포: https://youjin1101.github.io/viewer/ (저장소 **Settings → Pages → Branch: `main` / `(root)`**)
 
 ## 구조
 

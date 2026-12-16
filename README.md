@@ -5,7 +5,7 @@
 ## 실행
 
 - 로컬: `index.html`을 브라우저에서 바로 열거나, 폴더에서 `python -m http.server 8000` 실행 후 http://localhost:8000 접속
-- 배포: GitHub 저장소 **Settings → Pages → Branch: `main` / `(root)`** 선택
+- 배포: https://youjin1101.github.io/viewer/ (저장소 **Settings → Pages → Branch: `main` / `(root)`**)
 
 ## 구조
 
